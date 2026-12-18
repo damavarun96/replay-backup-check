@@ -1,1 +1,10 @@
-IyBUZXN0aW5nIFJlcGxheSBCYWNrdXAgQ2hlY2sKClRyeSB0d28gc21hbGwgbG9jYWwgZm9sZGVycyBmaXJzdC4gQ29weSBhIGRpc3Bvc2FibGUgdmlkZW8gaW50byBib3RoLCB0aGVuIHJlbW92ZSBpdCBmcm9tIHRoZSBiYWNrdXAgZm9sZGVyIGFuZCBydW4gdGhlIGNoZWNrIGFnYWluLiBFeHBlY3QgYHZlcmlmaWVkYCB3aGVuIGJvdGggY29waWVzIG1hdGNoIGFuZCBgbWlzc2luZ2Agd2hlbiB0aGUgYmFja3VwIGNvcHkgaXMgYWJzZW50LiBOZXZlciB1c2UgeW91ciBvbmx5IGNvcHkgZm9yIGEgdGVzdC4KCmBgYHNoCnB5dGhvbjMgcmVwbGF5X2NoZWNrLnB5IC4vb3JpZ2luYWxzIC4vYmFja3VwcwpweXRob24zIC1tIHVuaXR0ZXN0IC12CmBgYAoKVG8gcmVwb3J0IGEgcHJvYmxlbSwgaW5jbHVkZSB5b3VyIG9wZXJhdGluZyBzeXN0ZW0sIFB5dGhvbiB2ZXJzaW9uLCB0aGUgY29tbWFuZCB3aXRoIGdlbmVyaWMgZm9sZGVyIG5hbWVzLCBhbmQgdGhlIGV4cGVjdGVkIGFuZCBhY3R1YWwgc3RhdHVzZXMuIEEgbWluaW1hbCBleGFtcGxlIHdpdGggc3ludGhldGljIGZpbGVzIGlzIGVub3VnaC4gUGxlYXNlIGRvIG5vdCBzaGFyZSByZWNvcmRpbmdzLCBwZXJzb25hbCBmb2xkZXIgcGF0aHMsIG9yIGZ1bGwgYXJjaGl2ZSByZXBvcnRzLgo=
+# Testing Replay Backup Check
+
+Try two small local folders first. Copy a disposable video into both, then remove it from the backup folder and run the check again. Expect `verified` when both copies match and `missing` when the backup copy is absent. Never use your only copy for a test.
+
+```sh
+python3 replay_check.py ./originals ./backups
+python3 -m unittest -v
+```
+
+To report a problem, include your operating system, Python version, the command with generic folder names, and the expected and actual statuses. A minimal example with synthetic files is enough. Please do not share recordings, personal folder paths, or full archive reports.
